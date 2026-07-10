@@ -1,6 +1,6 @@
 # I3SB_3D
 
-Official PyTorch implementation of:
+Implementation of:
 
 **Mobile Head CT Noise Reduction Using Implicit Image-to-Image Schrödinger Bridge**
 
